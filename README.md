@@ -76,4 +76,45 @@ pip install -r requirements.txt
 
 ### Execution
 
-1. Open
+1. Open `Week_3_Assessment.ipynb` using Jupyter Notebook or VS Code.
+2. Install all required libraries.
+3. Run all notebook cells in order.
+4. Ensure the trained model is saved.
+5. Start the FastAPI application:
+
+```bash
+python -m uvicorn app:app --reload
+```
+
+6. Open the API documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+7. Test the `/predict` endpoint using sample text.
+
+### Evaluation Metrics
+
+- Accuracy
+- Macro F1 Score
+- Confusion Matrix
+- Training Time
+- Inference Time
+
+### Learning Outcomes
+
+- Neural network implementation.
+- Deep learning with PyTorch.
+- Natural Language Processing.
+- Word embeddings.
+- Transformer fine-tuning.
+- Model deployment using FastAPI.
+
+### Author
+
+**Shoban E**
+
+### Conclusion
+
+Successfully implemented the Week 3 Deep Learning and NLP assessment in a single Jupyter Notebook, covering neural networks, NLP classification, transformer models and API deployment.
