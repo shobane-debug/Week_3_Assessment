@@ -1,0 +1,12 @@
+
+numpy
+pandas
+matplotlib
+torch
+scikit-learn
+nltk
+gensim
+transformers
+datasets
+fastapi
+uvicorn
